@@ -1,0 +1,6 @@
+url: https://github.com/tanson515/dsh-mesh-inject
+name: tanson515/dsh-mesh-inject
+category: session
+description:
+  en: Posts a message into a DSH session by id over HTTP, including desktop sessions the headless CLI cannot resume.
+  zh: 按会话 id 向 DSH 会话投递消息，包括 headless CLI 无法续接的桌面会话。
